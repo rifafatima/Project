@@ -1,0 +1,245 @@
+/* 🌱 General Page Layout */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f8fff8;
+  color: #1b4332;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+h1, h2, h3 {
+  color: #2d6a4f;
+}
+
+button {
+  background-color: #2d6a4f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.2rem;
+  margin: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #40916c;
+  transform: translateY(-2px);
+}
+
+/* 🌿 Main Container */
+.container {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(45, 106, 79, 0.15);
+  padding: 2rem;
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+/* ✨ Fade Transition Between Questions */
+.fade-wrapper {
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  opacity: 1;
+}
+
+.fade-wrapper.fade-out {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.fade-wrapper.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 💬 Question Section */
+.question {
+  margin-bottom: 2rem;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.options button {
+  background: #d8f3dc;
+  color: #1b4332;
+  border: 1px solid #b7e4c7;
+}
+
+.options button:hover {
+  background: #b7e4c7;
+}
+
+.options button.selected {
+  background: #95d5b2;
+  border: 2px solid #40916c;
+}
+
+/* 📊 Progress Bar */
+.progress {
+  margin-top: 1.5rem;
+  height: 10px;
+  background-color: #e9f5ec;
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress .bar {
+  background-color: #2d6a4f;
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.4s ease;
+}
+
+.progress p {
+  font-size: 0.9rem;
+  color: #1b4332;
+  margin-top: 0.5rem;
+}
+
+/* 🧠 Result Page */
+.result {
+  text-align: center;
+}
+
+.result h2 {
+  color: #2d6a4f;
+  margin-bottom: 1rem;
+}
+
+.result p {
+  font-size: 1.1rem;
+  color: #40916c;
+}
+
+/* 🌈 Transitions */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 1.5rem;
+  }
+
+  button {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  .options button {
+    font-size: 0.95rem;
+    padding: 0.6rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/* 🌱 Question Container */
+.question {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.1);
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+.question h2 {
+  font-size: 1.4rem;
+  color: #2d6a4f;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+/* 🌿 Options */
+.options {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1rem;
+}
+
+/* ✨ Option Buttons */
+.options button {
+  background: #d8f3dc;
+  border: 1px solid #b7e4c7;
+  color: #1b4332;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* 🪷 Hover + Focus Effects */
+.options button:hover,
+.options button:focus {
+  background: #b7e4c7;
+  border-color: #74c69d;
+  outline: none;
+  transform: translateY(-2px);
+}
+
+/* 💚 Selected State */
+.options button.selected {
+  background: #95d5b2;
+  border: 2px solid #2d6a4f;
+  color: #1b4332;
+  font-weight: 600;
+  transform: scale(1.02);
+}
+
+/* 🌈 Fade Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .question {
+    padding: 1.5rem;
+  }
+
+  .question h2 {
+    font-size: 1.2rem;
+  }
+
+  .options button {
+    font-size: 0.95rem;
+    padding: 0.8rem;
+  }
+}
+
